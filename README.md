@@ -51,8 +51,8 @@ trading_bot/
 ### 2. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/trading-bot.git
-cd trading-bot
+git clone https://github.com/Alphabeast1707/Trading-Bot.git
+cd Trading-Bot
 ```
 
 ### 3. Create a Virtual Environment
