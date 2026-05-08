@@ -1,0 +1,17 @@
+2026-05-09 01:44:02 | INFO     | trading_bot.setup_logging:58 | Logger initialized — log file: logs/trading_bot_20260509_014402.log
+2026-05-09 01:44:02 | DEBUG    | trading_bot.validate_symbol:62 | Symbol validated: BTCUSDT
+2026-05-09 01:44:02 | DEBUG    | trading_bot.validate_side:84 | Side validated: BUY
+2026-05-09 01:44:02 | DEBUG    | trading_bot.validate_order_type:107 | Order type validated: MARKET
+2026-05-09 01:44:02 | DEBUG    | trading_bot.validate_quantity:128 | Quantity validated: 0.01
+2026-05-09 01:44:02 | INFO     | trading_bot.validate_order:234 | All parameters validated successfully.
+2026-05-09 01:44:02 | INFO     | trading_bot.__init__:72 | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2026-05-09 01:44:02 | DEBUG    | trading_bot._request:127 | API Request  → GET /fapi/v1/ping | params={}
+2026-05-09 01:44:02 | DEBUG    | trading_bot._request:140 | API Response ← GET /fapi/v1/ping | status=200 | body={}
+2026-05-09 01:44:02 | INFO     | trading_bot.ping:188 | API ping successful.
+2026-05-09 01:44:02 | INFO     | trading_bot.place_order:120 | Placing BUY MARKET order: symbol=BTCUSDT qty=0.01 price=None stop=None
+2026-05-09 01:44:02 | DEBUG    | trading_bot._request:127 | API Request  → POST /fapi/v1/order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.01', 'timestamp': 1778271242991, 'recvWindow': 5000}
+2026-05-09 01:44:03 | DEBUG    | trading_bot._request:140 | API Response ← POST /fapi/v1/order | status=200 | body={"orderId":13121653988,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"s1veMFZ2g4rkaaWVaISvox","price":"0.00","avgPrice":"0.00","origQty":"0.0100","executedQty":"0.0000","cumQty":"0.0000","cumQuote":"0.000000","timeInForce":"GTC","type":"MARKET","reduceOnly":false,"closePosition":false,"side":"BUY","positionSide":"BOTH","stopPrice":"0.00","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","priceMatch":"NONE","selfTradePreventionMode":"EXPIRE_MAKER","goodTillDate":0,"updat
+2026-05-09 01:44:03 | INFO     | trading_bot.place_order:135 | Order placed — orderId=13121653988 status=NEW
+2026-05-09 01:44:03 | DEBUG    | trading_bot.place_order:136 | Full order response: {'orderId': 13121653988, 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'status': 'NEW', 'origQty': '0.0100', 'executedQty': '0.0000', 'price': '0.00', 'avgPrice': '0.00', 'stopPrice': '0.00', 'timeInForce': 'GTC', 'updateTime': 1778271243091}
+2026-05-09 01:44:03 | INFO     | trading_bot.execute_order:157 | Order execution completed successfully.
+2026-05-09 01:44:03 | INFO     | trading_bot.close:206 | BinanceClient connection closed.
